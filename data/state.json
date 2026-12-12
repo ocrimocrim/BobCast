@@ -328,7 +328,7 @@
     "Korvus": "324",
     "Thalia": "121",
     "HappyTree": "121",
-    "Lichtbringer": "322",
+    "Lichtbringer": "220",
     "Pfitschi": "124",
     "Rinitor": "223",
     "Yasi": "321",
@@ -418,5 +418,5 @@
     "Busch": "320",
     "Munaari": "123"
   },
-  "last_run_source": "online"
+  "last_run_source": "ranking"
 }
