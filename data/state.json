@@ -308,7 +308,7 @@
     "Enanthate": "322",
     "Noctriel": "321",
     "Quark": "224",
-    "Happyguard": "221",
+    "Happyguard": "220",
     "HoneyWesp": "121",
     "MystioMerc": "221",
     "Ashborne": "220",
@@ -328,7 +328,7 @@
     "Korvus": "324",
     "Thalia": "121",
     "HappyTree": "121",
-    "Lichtbringer": "220",
+    "Lichtbringer": "322",
     "Pfitschi": "124",
     "Rinitor": "223",
     "Yasi": "321",
@@ -420,5 +420,5 @@
     "Promise": "322",
     "Grooot": "124"
   },
-  "last_run_source": "online"
+  "last_run_source": "ranking"
 }
