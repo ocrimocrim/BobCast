@@ -24,7 +24,7 @@
     "IrkedTame": "224",
     "Nemo": "222",
     "marryme": "320",
-    "OgGacek": "120",
+    "OgGacek": "222",
     "SungJinwoo": "320",
     "Sagoyo": "120",
     "CardiB": "121",
@@ -423,7 +423,8 @@
     "Sailex": "320",
     "seph": "223",
     "level": "323",
-    "Mantarochen": "322"
+    "Mantarochen": "322",
+    "BluntForceTrauma": "120"
   },
-  "last_run_source": "online"
+  "last_run_source": "ranking"
 }
