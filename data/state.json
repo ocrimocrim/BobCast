@@ -2,7 +2,7 @@
   "players": {
     "Threnody": "220",
     "Nalthis": "220",
-    "Dragneel": "320",
+    "Dragneel": "322",
     "Cardmaster": "224",
     "JustAnAmazingGuy": "323",
     "Albert": "221",
@@ -426,5 +426,5 @@
     "Mantarochen": "322",
     "BluntForceTrauma": "120"
   },
-  "last_run_source": "ranking"
+  "last_run_source": "online"
 }
