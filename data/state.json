@@ -3,7 +3,7 @@
     "Threnody": "220",
     "Nalthis": "220",
     "Dragneel": "322",
-    "Cardmaster": "224",
+    "Cardmaster": "324",
     "JustAnAmazingGuy": "323",
     "Albert": "221",
     "Amelia": "224",
@@ -424,7 +424,8 @@
     "seph": "223",
     "level": "323",
     "Mantarochen": "322",
-    "BluntForceTrauma": "120"
+    "BluntForceTrauma": "120",
+    "CardMasterJunior": "224"
   },
-  "last_run_source": "online"
+  "last_run_source": "ranking"
 }
